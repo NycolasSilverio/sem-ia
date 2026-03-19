@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeroporto Inteligente | Dashboard Profissional</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header class="header">
+        <h1>✈️ Sistema de Controle: Aeroporto Inteligente</h1>
+        <div class="status-bar">Status: <span id="sys-status" class="online">ONLINE</span></div>
+    </header>
+
+    <main class="dashboard">
+        <section class="card controls">
+            <h2>Comandos de Operação</h2>
+            <p>Inicie a simulação do fluxo completo de embarque.</p>
+            <button id="btn-simular" class="btn-primary">Iniciar Fluxo de Embarque</button>
+        </section>
+
+        <section class="card terminal-view">
+            <h2>Terminal de Operações (Logs)</h2>
+            <div id="log-output" class="log-container">
+                <p class="log-line system">SISTEMA INICIADO. Aguardando comandos...</p>
+            </div>
+        </section>
+    </main>
+
+    <script type="models" src="src/main.js"></script>
+
+</body>
+</html>
